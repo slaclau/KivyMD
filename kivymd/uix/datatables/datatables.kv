@@ -107,7 +107,7 @@
         id: header
         rows: 1
         cols_minimum: root.cols_minimum
-        adaptive_size: True
+        adaptive_height: True
         padding: 0, "8dp", 0, 0
         md_bg_color:
             root.theme_cls.bg_light \
@@ -147,7 +147,8 @@
         cols_minimum: root.cols_minimum
         default_size: None, dp(52)
         default_size_hint: 1, None
-        size_hint: None, None
+        size_hint_min: self.minimum_width, self.minimum_height
+        size_hint: 1, None
         height: self.minimum_height
         width: self.minimum_width
         multiselect: True
